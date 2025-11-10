@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "H2", "H2\H2.csproj", "{65F7EC5A-9B5C-4A8C-8AEF-B786B88A1FFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "H2.Abstract", "H2.Abstract\H2.Abstract.csproj", "{52F3E13E-1F92-4D71-877A-100F0A4F1E7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "H2.Util", "H2.Util\H2.Util.csproj", "{23032A7C-C4F1-4F59-ADEB-8316EB7BC7BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65F7EC5A-9B5C-4A8C-8AEF-B786B88A1FFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65F7EC5A-9B5C-4A8C-8AEF-B786B88A1FFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65F7EC5A-9B5C-4A8C-8AEF-B786B88A1FFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65F7EC5A-9B5C-4A8C-8AEF-B786B88A1FFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52F3E13E-1F92-4D71-877A-100F0A4F1E7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52F3E13E-1F92-4D71-877A-100F0A4F1E7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52F3E13E-1F92-4D71-877A-100F0A4F1E7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52F3E13E-1F92-4D71-877A-100F0A4F1E7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23032A7C-C4F1-4F59-ADEB-8316EB7BC7BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23032A7C-C4F1-4F59-ADEB-8316EB7BC7BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23032A7C-C4F1-4F59-ADEB-8316EB7BC7BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23032A7C-C4F1-4F59-ADEB-8316EB7BC7BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA218386-8915-4A39-B54F-B0363264A58B}
+	EndGlobalSection
+EndGlobal
