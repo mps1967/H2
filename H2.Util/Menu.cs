@@ -30,12 +30,16 @@ namespace H2.Util
                 console.Write(Environment.NewLine);
                 Console.Write(":");
                 string choice = console.ReadLine();
+                if (choice == null) return 0;
+                choice = choice.Trim();
+                if (choice.Length == 0) return 0;
                 int ret;
                 if (int.TryParse(choice, out ret))
                 {
                     if (ret >= 0 && ret <= num) return ret;
                 }
                 console.Write("invalid input!");
+                console.Write(Environment.NewLine);
             }
             return 0;  // exit after too many errors.
         }
